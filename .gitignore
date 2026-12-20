@@ -1,0 +1,10 @@
+data/
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.cache/
+hf_cache/
+*.pyc
+ftpipe.toml
+FINDINGS.md
